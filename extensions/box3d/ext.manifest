@@ -1,0 +1,16 @@
+name: "Box3D"
+platforms:
+    x86_64-win32:
+        context:
+            flags: [
+                "-fpermissive",
+                "-Wno-write-strings",
+                "-Wno-pointer-arith",
+                "-Wno-missing-braces",
+                "-Wno-c++-compat",
+                "-Wno-unused-private-field"
+            ]
+            defines: [
+                "DM_PLATFORM_WINDOWS",
+                "DDM_DEBUG"
+            ]
